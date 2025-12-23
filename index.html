@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thatix</title>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <!-- Header Area -->
+    <header>
+      <nav>
+        <div class="logo-area">
+          <a class="logo-link" href="./index.html">
+            <img
+              class="logo"
+              src="./assets/logo.png"
+              alt="Thatix Recipes Logo"
+            />
+          </a>
+        </div>
+
+        <div class="menu-area"></div>
+      </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+      <div class="hero-area">
+        <h1 class="hero-area-title">Search Your Favorite Recipes</h1>
+        <p>
+          Discover delicious recipes and food tips from a handful of simple
+          ingredients typify the fresh, vibrant flavours of Greek cuisine!
+        </p>
+      </div>
+
+      <div class="search-area">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search for recipes..."
+        />
+        <button id="search-button"></button>
+      </div>
+      <div class="recipe-area-title">
+        <h2>Latest Recipes</h2>
+      </div>
+
+      <!-- Loader -->
+      <div class="loader" id="loader"></div>
+
+      <!-- Recipe Results Area -->
+      <div class="results-area" id="results-area"></div>
+
+      <!-- Recipe Details Modal -->
+      <dialog class="modal" id="recipe-modal">
+        <div class="recipe-modal-content">
+          <img
+            class="recipe-modal-image"
+            id="recipe-modal-image"
+            src=""
+            alt="Recipe Image"
+          />
+          <div class="recipe-modal-body" id="recipe-modal-body">
+            <h2 id="recipe-modal-title">Recipe Title</h2>
+            <h3 id="recipe-modal-category"></h3>
+            <h3 id="recipe-modal-area"></h3>
+            <h3>Ingredients:</h3>
+            <ul id="recipe-modal-ingredients-list"></ul>
+            <h3 id="recipe-modal-instructions-title">Recipe Instructions:</h3>
+            <p id="recipe-modal-instructions"></p>
+          </div>
+
+          <span class="modal-close-button" id="modal-close-button"
+            >&times;</span
+          >
+        </div>
+      </dialog>
+    </main>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-to-top-btn" class="scroll-to-top-btn">↑</button>
+
+    <!-- Footer Area -->
+    <footer>
+      <div class="footer-area">
+        <div class="footer-text">
+          <p>&copy; 2025 Thatix. All rights reserved.</p>
+        </div>
+
+        <div class="footer-socials"></div>
+      </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="./js/script.js"></script>
+  </body>
+</html>
